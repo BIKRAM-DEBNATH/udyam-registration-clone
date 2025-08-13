@@ -241,7 +241,7 @@ function FormStep({ currentStep = 1, onNavigateToSuccess, onNavigateToStep }) {
           } else {
             console.error("onNavigateToStep is not available or not a function:", onNavigateToStep)
             // Fallback: just increment step locally if possible
-            alert("Navigation function not available. Please refresh the page.")
+            // alert("Navigation function not available. Please refresh the page.")
           }
         }
       } else {
