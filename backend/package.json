@@ -1,0 +1,50 @@
+{
+  "name": "udyam-registration-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Udyam Registration Form Clone",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "scrape": "node ../scripts/scraper.js",
+    "test": "jest --testEnvironment=node",
+    "test:watch": "jest --watch --testEnvironment=node",
+    "test:coverage": "jest --coverage --testEnvironment=node"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "twilio": "^5.8.0"
+  },
+  "devDependencies": {
+    "jest": "^29.6.2",
+    "nodemon": "^3.0.1",
+    "puppeteer": "^21.1.1",
+    "supertest": "^6.3.3"
+  },
+  "jest": {
+    "testEnvironment": "node",
+    "collectCoverageFrom": [
+      "src/**/*.js",
+      "!src/server.js"
+    ],
+    "coverageDirectory": "coverage",
+    "coverageReporters": [
+      "text",
+      "lcov",
+      "html"
+    ]
+  },
+  "keywords": [
+    "udyam",
+    "registration",
+    "mern",
+    "express",
+    "mongodb"
+  ],
+  "author": "Developer",
+  "license": "MIT"
+}

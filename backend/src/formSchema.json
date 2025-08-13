@@ -1,0 +1,155 @@
+{
+  "title": "Udyam Registration Form",
+  "description": "MSME Registration Portal - Steps 1 & 2",
+  "steps": [
+    {
+      "stepNumber": 1,
+      "title": "Aadhaar & Mobile Verification",
+      "description": "Enter your Aadhaar number, mobile number and verify with OTP",
+      "fields": [
+        {
+          "name": "aadhaar",
+          "type": "text",
+          "label": "Aadhaar Number",
+          "placeholder": "Enter 12-digit Aadhaar Number",
+          "validation": {
+            "required": true,
+            "pattern": "^[0-9]{12}$",
+            "minLength": 12,
+            "maxLength": 12
+          },
+          "step": 1,
+          "order": 1
+        },
+        {
+          "name": "mobile",
+          "type": "tel",
+          "label": "Mobile Number",
+          "placeholder": "Enter 10-digit mobile number",
+          "validation": {
+            "required": true,
+            "pattern": "^[6-9][0-9]{9}$",
+            "minLength": 10,
+            "maxLength": 10
+          },
+          "step": 1,
+          "order": 2
+        },
+        {
+          "name": "otp",
+          "type": "text",
+          "label": "OTP",
+          "placeholder": "Enter 6-digit OTP",
+          "validation": {
+            "required": true,
+            "pattern": "^[0-9]{6}$",
+            "minLength": 6,
+            "maxLength": 6
+          },
+          "step": 1,
+          "order": 3
+        }
+      ]
+    },
+    {
+      "stepNumber": 2,
+      "title": "PAN & Contact Details",
+      "description": "Enter your PAN details, address and contact information",
+      "fields": [
+        {
+          "name": "pan",
+          "type": "text",
+          "label": "PAN Number",
+          "placeholder": "Enter 10-digit PAN Number (e.g., ABCDE1234F)",
+          "validation": {
+            "required": true,
+            "pattern": "^[A-Za-z]{5}[0-9]{4}[A-Za-z]{1}$",
+            "minLength": 10,
+            "maxLength": 10
+          },
+          "step": 2,
+          "order": 1
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "label": "Name as per PAN",
+          "placeholder": "Enter name as per PAN card",
+          "validation": {
+            "required": true,
+            "pattern": "^[A-Za-z\\s]{2,50}$"
+          },
+          "step": 2,
+          "order": 2
+        },
+        {
+          "name": "email",
+          "type": "email",
+          "label": "Email Address",
+          "placeholder": "Enter email address",
+          "validation": {
+            "required": true,
+            "pattern": "^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$"
+          },
+          "step": 2,
+          "order": 3
+        },
+        {
+          "name": "pincode",
+          "type": "text",
+          "label": "PIN Code",
+          "placeholder": "Enter 6-digit PIN code",
+          "validation": {
+            "required": true,
+            "pattern": "^[0-9]{6}$",
+            "minLength": 6,
+            "maxLength": 6
+          },
+          "step": 2,
+          "order": 4,
+          "autoFill": true
+        },
+        {
+          "name": "city",
+          "type": "text",
+          "label": "City",
+          "placeholder": "City (auto-filled from PIN)",
+          "validation": {
+            "required": true,
+            "pattern": "^[A-Za-z\\s]{2,50}$"
+          },
+          "step": 2,
+          "order": 5,
+          "autoFilled": true
+        },
+        {
+          "name": "state",
+          "type": "text",
+          "label": "State",
+          "placeholder": "State (auto-filled from PIN)",
+          "validation": {
+            "required": true,
+            "pattern": "^[A-Za-z\\s]{2,50}$"
+          },
+          "step": 2,
+          "order": 6,
+          "autoFilled": true
+        },
+        {
+          "name": "address",
+          "type": "textarea",
+          "label": "Complete Address",
+          "placeholder": "Enter your complete address",
+          "validation": {
+            "required": true,
+            "minLength": 10,
+            "maxLength": 200
+          },
+          "step": 2,
+          "order": 7
+        }
+      ]
+    }
+  ],
+  "totalSteps": 2
+}

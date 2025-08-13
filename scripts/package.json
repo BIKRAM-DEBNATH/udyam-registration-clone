@@ -1,0 +1,15 @@
+{
+  "name": "udyam-database-scripts",
+  "version": "1.0.0",
+  "description": "Database management scripts for Udyam Registration",
+  "scripts": {
+    "init": "node init-database.js",
+    "seed": "node seed-database.js",
+    "backup": "node backup-database.js",
+    "stats": "node database-stats.js",
+    "restore": "node restore-database.js"
+  },
+  "dependencies": {
+    "mongoose": "^7.0.0"
+  }
+}
